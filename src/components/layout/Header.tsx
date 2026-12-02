@@ -122,7 +122,7 @@ const Header = () => {
         {/* Desktop Right Side */}
         <div className="hidden items-center space-x-4 md:flex">
           <a
-            href="tel:01174420310"
+            href="tel:44 7949 956279"
             className="flex items-center text-sm font-medium text-muted-foreground hover:text-gold transition-colors"
           >
             <Phone className="mr-2 h-4 w-4" />
