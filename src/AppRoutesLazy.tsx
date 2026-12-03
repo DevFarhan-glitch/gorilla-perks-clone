@@ -96,6 +96,7 @@ const AccountancyFirmsInCardiff = lazyWithRetry(() => import("./pages/Accountanc
 const Top10AccountancyFirmsInLeicester = lazyWithRetry(() => import("./pages/Top10AccountancyFirmsInLeicester"));
 const LimitedCompanyVsSoleTrader = lazyWithRetry(() => import("./pages/LimitedCompanyVsSoleTrader"));
 const SalaryVsDividendsUK = lazyWithRetry(() => import("./pages/SalaryVsDividendsUK"));
+const AccountancyFirmsInBallymena = lazyWithRetry(() => import("./pages/AccountancyFirmsInBallymena"));
 
 export const AppRoutesLazy = () => (
   <>
@@ -283,6 +284,8 @@ export const AppRoutesLazy = () => (
         <Route path="/limited-company-vs-sole-trader/" element={<LimitedCompanyVsSoleTrader />} />
         <Route path="/salary-vs-dividends-uk" element={<SalaryVsDividendsUK />} />
         <Route path="/salary-vs-dividends-uk/" element={<SalaryVsDividendsUK />} />
+        <Route path="/accountancy-firms-in-ballymena" element={<AccountancyFirmsInBallymena />} />
+        <Route path="/accountancy-firms-in-ballymena/" element={<AccountancyFirmsInBallymena />} />
         <Route path="/privacy-policy" element={<PrivacyPolicy />} />
         <Route path="/privacy-policy/" element={<PrivacyPolicy />} />
         {/* ── 301-EQUIVALENT CLIENT-SIDE REDIRECTS ────────────────── */}

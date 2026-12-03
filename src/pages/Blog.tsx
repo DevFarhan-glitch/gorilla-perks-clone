@@ -690,6 +690,22 @@ const allBlogs = [
     readTime: "8 min read",
     featured: false,
     tags: ["Director Salary", "Dividends", "Corporation Tax", "Tax Planning", "Contractor Accounting", "National Insurance"]
+  },
+  {
+    id: "accountancy-firms-in-ballymena",
+    slug: "/accountancy-firms-in-ballymena",
+    title: "Accountancy Firms in Ballymena: 5 Local Accountants",
+    subtitle: "Accountancy Firms in Ballymena: Local Accountants and Services Compared",
+    excerpt:
+      "Compare five accountancy firms in Ballymena, including their locations and services. Find accountants for tax, bookkeeping, payroll and business accounts.",
+    category: "Accounting Firms",
+    categoryColor: "amber",
+    image: "/Accountancy Services in Ballymena.webp",
+    author: "Henleaze Team",
+    date: "December 2026",
+    readTime: "8 min read",
+    featured: false,
+    tags: ["Accounting Firms", "Ballymena", "Accountants Ballymena", "Chartered Accountants", "Bookkeeping", "Payroll"]
   }
 ];
 

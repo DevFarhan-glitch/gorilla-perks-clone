@@ -94,6 +94,7 @@ import AccountancyFirmsInCardiff from "./pages/AccountancyFirmsInCardiff";
 import Top10AccountancyFirmsInLeicester from "./pages/Top10AccountancyFirmsInLeicester";
 import LimitedCompanyVsSoleTrader from "./pages/LimitedCompanyVsSoleTrader";
 import SalaryVsDividendsUK from "./pages/SalaryVsDividendsUK";
+import AccountancyFirmsInBallymena from "./pages/AccountancyFirmsInBallymena";
 
 export const AppRoutesStatic = () => (
   <>
@@ -280,6 +281,8 @@ export const AppRoutesStatic = () => (
       <Route path="/limited-company-vs-sole-trader/" element={<LimitedCompanyVsSoleTrader />} />
       <Route path="/salary-vs-dividends-uk" element={<SalaryVsDividendsUK />} />
       <Route path="/salary-vs-dividends-uk/" element={<SalaryVsDividendsUK />} />
+      <Route path="/accountancy-firms-in-ballymena" element={<AccountancyFirmsInBallymena />} />
+      <Route path="/accountancy-firms-in-ballymena/" element={<AccountancyFirmsInBallymena />} />
       <Route path="/privacy-policy" element={<PrivacyPolicy />} />
       <Route path="/privacy-policy/" element={<PrivacyPolicy />} />
       {/* ── 301-EQUIVALENT CLIENT-SIDE REDIRECTS ────────────────── */}

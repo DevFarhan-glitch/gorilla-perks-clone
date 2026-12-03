@@ -89,5 +89,6 @@ export const PRERENDER_ROUTES = [
   "/accountancy-firms-in-cardiff",
   "/top-10-accountancy-firms-in-leicester",
   "/limited-company-vs-sole-trader",
-  "/salary-vs-dividends-uk"
+  "/salary-vs-dividends-uk",
+  "/accountancy-firms-in-ballymena"
 ];
