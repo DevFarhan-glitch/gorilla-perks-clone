@@ -253,5 +253,17 @@ export const blogPosts: BlogPost[] = [
     image: "/Salary vs Dividends in the UK.webp",
     slug: "/salary-vs-dividends-uk"
   },
+  {
+    id: 26,
+    title: "Accounting Firms in Norwich: 7 Firms for Individuals and Businesses",
+    excerpt: "Compare 7 accounting firms in Norwich, explore their services and find the right accountant for personal tax, small business accounting & company finances.",
+    content: "Redirecting...",
+    author: "Henleaze Team",
+    date: "December 2026",
+    readTime: "9 min read",
+    category: "Accounting Firms",
+    image: "/Accounting Firms in Norwich.webp",
+    slug: "/accounting-firms-in-norwich"
+  },
 ];
 

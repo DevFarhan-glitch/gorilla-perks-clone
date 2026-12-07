@@ -692,6 +692,7 @@ const allBlogs = [
     tags: ["Director Salary", "Dividends", "Corporation Tax", "Tax Planning", "Contractor Accounting", "National Insurance"]
   },
   {
+<<<<<<< Updated upstream
     id: "accountancy-firms-in-ballymena",
     slug: "/accountancy-firms-in-ballymena",
     title: "Accountancy Firms in Ballymena: 5 Local Accountants",
@@ -706,6 +707,22 @@ const allBlogs = [
     readTime: "8 min read",
     featured: false,
     tags: ["Accounting Firms", "Ballymena", "Accountants Ballymena", "Chartered Accountants", "Bookkeeping", "Payroll"]
+=======
+    id: "accounting-firms-in-norwich",
+    slug: "/accounting-firms-in-norwich",
+    title: "Accounting Firms in Norwich: 7 Firms for Individuals and Businesses",
+    subtitle: "Accounting Firms in Norwich: 7 Firms to Compare",
+    excerpt:
+      "Compare 7 accounting firms in Norwich, explore their services and find the right accountant for personal tax, small business accounting & company finances.",
+    category: "Accounting Firms",
+    categoryColor: "amber",
+    image: "/Accounting Firms in Norwich.webp",
+    author: "Henleaze Team",
+    date: "December 2026",
+    readTime: "9 min read",
+    featured: false,
+    tags: ["Accounting Firms", "Norwich", "Accountants Norwich", "Chartered Accountants", "Small Business", "Personal Tax"]
+>>>>>>> Stashed changes
   }
 ];
 

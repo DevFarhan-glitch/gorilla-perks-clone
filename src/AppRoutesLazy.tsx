@@ -96,7 +96,11 @@ const AccountancyFirmsInCardiff = lazyWithRetry(() => import("./pages/Accountanc
 const Top10AccountancyFirmsInLeicester = lazyWithRetry(() => import("./pages/Top10AccountancyFirmsInLeicester"));
 const LimitedCompanyVsSoleTrader = lazyWithRetry(() => import("./pages/LimitedCompanyVsSoleTrader"));
 const SalaryVsDividendsUK = lazyWithRetry(() => import("./pages/SalaryVsDividendsUK"));
+<<<<<<< Updated upstream
 const AccountancyFirmsInBallymena = lazyWithRetry(() => import("./pages/AccountancyFirmsInBallymena"));
+=======
+const AccountingFirmsInNorwich = lazyWithRetry(() => import("./pages/AccountingFirmsInNorwich"));
+>>>>>>> Stashed changes
 
 export const AppRoutesLazy = () => (
   <>
@@ -284,8 +288,13 @@ export const AppRoutesLazy = () => (
         <Route path="/limited-company-vs-sole-trader/" element={<LimitedCompanyVsSoleTrader />} />
         <Route path="/salary-vs-dividends-uk" element={<SalaryVsDividendsUK />} />
         <Route path="/salary-vs-dividends-uk/" element={<SalaryVsDividendsUK />} />
+<<<<<<< Updated upstream
         <Route path="/accountancy-firms-in-ballymena" element={<AccountancyFirmsInBallymena />} />
         <Route path="/accountancy-firms-in-ballymena/" element={<AccountancyFirmsInBallymena />} />
+=======
+        <Route path="/accounting-firms-in-norwich" element={<AccountingFirmsInNorwich />} />
+        <Route path="/accounting-firms-in-norwich/" element={<AccountingFirmsInNorwich />} />
+>>>>>>> Stashed changes
         <Route path="/privacy-policy" element={<PrivacyPolicy />} />
         <Route path="/privacy-policy/" element={<PrivacyPolicy />} />
         {/* ── 301-EQUIVALENT CLIENT-SIDE REDIRECTS ────────────────── */}
