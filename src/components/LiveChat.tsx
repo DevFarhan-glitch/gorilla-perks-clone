@@ -355,7 +355,6 @@ const LiveChat = () => {
                     )}
                   </div>
 
-                  {/* Formspree Error Alert */}
                   {formspreeState.errors && (
                     <div className="flex items-start gap-2 rounded-xl bg-destructive/10 border border-destructive/20 p-2.5 text-xs text-destructive">
                       <AlertCircle className="h-4 w-4 shrink-0 mt-0.5" />

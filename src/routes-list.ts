@@ -90,9 +90,7 @@ export const PRERENDER_ROUTES = [
   "/top-10-accountancy-firms-in-leicester",
   "/limited-company-vs-sole-trader",
   "/salary-vs-dividends-uk",
-<<<<<<< Updated upstream
-  "/accountancy-firms-in-ballymena"
-=======
-  "/accounting-firms-in-norwich"
->>>>>>> Stashed changes
+  "/accountancy-firms-in-ballymena",
+  "/accounting-firms-in-norwich",
+  "/accounting-firms-in-newcastle"
 ];

@@ -94,11 +94,9 @@ import AccountancyFirmsInCardiff from "./pages/AccountancyFirmsInCardiff";
 import Top10AccountancyFirmsInLeicester from "./pages/Top10AccountancyFirmsInLeicester";
 import LimitedCompanyVsSoleTrader from "./pages/LimitedCompanyVsSoleTrader";
 import SalaryVsDividendsUK from "./pages/SalaryVsDividendsUK";
-<<<<<<< Updated upstream
 import AccountancyFirmsInBallymena from "./pages/AccountancyFirmsInBallymena";
-=======
 import AccountingFirmsInNorwich from "./pages/AccountingFirmsInNorwich";
->>>>>>> Stashed changes
+import AccountingFirmsInNewcastle from "./pages/AccountingFirmsInNewcastle";
 
 export const AppRoutesStatic = () => (
   <>
@@ -285,13 +283,12 @@ export const AppRoutesStatic = () => (
       <Route path="/limited-company-vs-sole-trader/" element={<LimitedCompanyVsSoleTrader />} />
       <Route path="/salary-vs-dividends-uk" element={<SalaryVsDividendsUK />} />
       <Route path="/salary-vs-dividends-uk/" element={<SalaryVsDividendsUK />} />
-<<<<<<< Updated upstream
       <Route path="/accountancy-firms-in-ballymena" element={<AccountancyFirmsInBallymena />} />
       <Route path="/accountancy-firms-in-ballymena/" element={<AccountancyFirmsInBallymena />} />
-=======
       <Route path="/accounting-firms-in-norwich" element={<AccountingFirmsInNorwich />} />
       <Route path="/accounting-firms-in-norwich/" element={<AccountingFirmsInNorwich />} />
->>>>>>> Stashed changes
+      <Route path="/accounting-firms-in-newcastle" element={<AccountingFirmsInNewcastle />} />
+      <Route path="/accounting-firms-in-newcastle/" element={<AccountingFirmsInNewcastle />} />
       <Route path="/privacy-policy" element={<PrivacyPolicy />} />
       <Route path="/privacy-policy/" element={<PrivacyPolicy />} />
       {/* ── 301-EQUIVALENT CLIENT-SIDE REDIRECTS ────────────────── */}

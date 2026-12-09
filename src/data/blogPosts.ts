@@ -265,5 +265,17 @@ export const blogPosts: BlogPost[] = [
     image: "/Accounting Firms in Norwich.webp",
     slug: "/accounting-firms-in-norwich"
   },
+  {
+    id: 27,
+    title: "Accounting Firms in Newcastle: 7 Firms Compared by Services",
+    excerpt: "Compare 7 accounting firms in Newcastle by services, expertise and client suitability. Find accountants for small businesses, tax and bookkeeping.",
+    content: "Redirecting...",
+    author: "Henleaze Team",
+    date: "December 2026",
+    readTime: "9 min read",
+    category: "Accounting Firms",
+    image: "/accounting-firms-in-newcastle.webp",
+    slug: "/accounting-firms-in-newcastle"
+  },
 ];
 

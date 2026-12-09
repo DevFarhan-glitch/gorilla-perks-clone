@@ -692,7 +692,6 @@ const allBlogs = [
     tags: ["Director Salary", "Dividends", "Corporation Tax", "Tax Planning", "Contractor Accounting", "National Insurance"]
   },
   {
-<<<<<<< Updated upstream
     id: "accountancy-firms-in-ballymena",
     slug: "/accountancy-firms-in-ballymena",
     title: "Accountancy Firms in Ballymena: 5 Local Accountants",
@@ -707,7 +706,8 @@ const allBlogs = [
     readTime: "8 min read",
     featured: false,
     tags: ["Accounting Firms", "Ballymena", "Accountants Ballymena", "Chartered Accountants", "Bookkeeping", "Payroll"]
-=======
+  },
+  {
     id: "accounting-firms-in-norwich",
     slug: "/accounting-firms-in-norwich",
     title: "Accounting Firms in Norwich: 7 Firms for Individuals and Businesses",
@@ -722,7 +722,22 @@ const allBlogs = [
     readTime: "9 min read",
     featured: false,
     tags: ["Accounting Firms", "Norwich", "Accountants Norwich", "Chartered Accountants", "Small Business", "Personal Tax"]
->>>>>>> Stashed changes
+  },
+  {
+    id: "accounting-firms-in-newcastle",
+    slug: "/accounting-firms-in-newcastle",
+    title: "Accounting Firms in Newcastle: 7 Firms Compared by Services",
+    subtitle: "Accounting Firms in Newcastle: 7 Local Experts to Consider",
+    excerpt:
+      "Compare 7 accounting firms in Newcastle by services, expertise and client suitability. Find accountants for small businesses, tax and bookkeeping.",
+    category: "Accounting Firms",
+    categoryColor: "amber",
+    image: "/accounting-firms-in-newcastle.webp",
+    author: "Henleaze Team",
+    date: "December 2026",
+    readTime: "9 min read",
+    featured: false,
+    tags: ["Accounting Firms", "Newcastle", "Accountants Newcastle", "Chartered Accountants", "Small Business", "Bookkeeping"]
   }
 ];
 
