@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import Layout from "@/components/layout/Layout";
 import NearbyLocationsSection from "@/components/common/NearbyLocationsSection";
 import LatestBlogsSection from "@/components/common/LatestBlogsSection";
+import CompareAccountingFirmsSection from "@/components/common/CompareAccountingFirmsSection";
 import { Button } from "@/components/ui/button";
 import {
   MapPin,
@@ -876,6 +877,9 @@ const AccountantsInSouthampton: React.FC = () => {
 
         {/* ── LATEST BLOGS & GUIDES ─────────────────────────────────── */}
         <LatestBlogsSection />
+
+        {/* ── COMPARE ACCOUNTING FIRMS IN OTHER UK CITIES ───────────── */}
+        <CompareAccountingFirmsSection currentCity="Southampton" />
 
         {/* ── FINAL CTA ─────────────────────────────────────────────── */}
         <section className="py-24 bg-navy text-white relative overflow-hidden">

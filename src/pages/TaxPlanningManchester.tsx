@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import Layout from "@/components/layout/Layout";
 import NearbyLocationsSection from "@/components/common/NearbyLocationsSection";
 import LatestBlogsSection from "@/components/common/LatestBlogsSection";
+import CompareAccountingFirmsSection from "@/components/common/CompareAccountingFirmsSection";
 import TrustBar from "@/components/home/TrustBar";
 import { Button } from "@/components/ui/button";
 import {
@@ -851,6 +852,9 @@ const TaxPlanningManchester: React.FC = () => {
 
             {/* LATEST BLOGS & GUIDES */}
             {/* <LatestBlogsSection /> */}
+
+            {/* COMPARE ACCOUNTING FIRMS IN OTHER UK CITIES */}
+            <CompareAccountingFirmsSection currentCity="Manchester" className="bg-slate-50" />
 
             {/* =========================================================================
                 FINAL HERO CTA SECTION
