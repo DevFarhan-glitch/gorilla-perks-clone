@@ -22,6 +22,7 @@ import {
 } from "lucide-react";
 import Layout from "@/components/layout/Layout";
 import { Button } from "@/components/ui/button";
+import CompareAccountingFirmsSection from "@/components/common/CompareAccountingFirmsSection";
 
 const sections = [
   { id: "how-to-choose", title: "How to Choose an Accountancy Firm in Leicester" },
@@ -375,18 +376,16 @@ const Top10AccountancyFirmsInLeicester = () => {
                     <li key={section.id}>
                       <button
                         onClick={() => scrollToSection(section.id)}
-                        className={`group flex items-baseline gap-3 w-full text-left text-sm transition-colors duration-150 ${
-                          activeSection === section.id
+                        className={`group flex items-baseline gap-3 w-full text-left text-sm transition-colors duration-150 ${activeSection === section.id
                             ? "text-amber-700 font-semibold"
                             : "text-gray-600 hover:text-gray-900"
-                        }`}
+                          }`}
                       >
                         <span
-                          className={`text-xs font-mono shrink-0 w-5 ${
-                            activeSection === section.id
+                          className={`text-xs font-mono shrink-0 w-5 ${activeSection === section.id
                               ? "text-amber-600 font-bold"
                               : "text-gray-400"
-                          }`}
+                            }`}
                         >
                           {String(idx + 1).padStart(2, "0")}
                         </span>
@@ -1123,6 +1122,9 @@ const Top10AccountancyFirmsInLeicester = () => {
             </div>
           </div>
         </div>
+
+        <CompareAccountingFirmsSection currentCity="Derby" />
+
       </Layout>
     </>
   );

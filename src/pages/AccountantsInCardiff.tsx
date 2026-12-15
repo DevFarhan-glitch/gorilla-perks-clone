@@ -4,7 +4,6 @@ import { Link } from "react-router-dom";
 import Layout from "@/components/layout/Layout";
 import NearbyLocationsSection from "@/components/common/NearbyLocationsSection";
 import LatestBlogsSection from "@/components/common/LatestBlogsSection";
-import CompareAccountingFirmsSection from "@/components/common/CompareAccountingFirmsSection";
 import { Button } from "@/components/ui/button";
 import {
   MapPin,
@@ -644,11 +643,10 @@ const AccountantsInCardiff: React.FC = () => {
                   <button
                     key={tab.id}
                     onClick={() => setActiveTab(tab.id as any)}
-                    className={`px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all ${
-                      activeTab === tab.id
+                    className={`px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all ${activeTab === tab.id
                         ? "bg-navy text-gold shadow-md"
                         : "bg-white text-gray-700 hover:bg-gray-200 border border-gray-200"
-                    }`}
+                      }`}
                   >
                     {tab.label}
                   </button>
@@ -853,7 +851,6 @@ const AccountantsInCardiff: React.FC = () => {
         {/* ── NEARBY LOCATIONS & LATEST BLOGS ───────────────────────── */}
         <NearbyLocationsSection currentCity="Cardiff" />
         <LatestBlogsSection />
-        <CompareAccountingFirmsSection currentCity="Cardiff" />
 
         {/* ── FINAL CTA: SPEAK TO A CARDIFF ACCOUNTANT ─────────────── */}
         <section className="py-16 md:py-24 bg-gradient-to-br from-navy via-slate-900 to-navy text-white text-center">

@@ -15,6 +15,7 @@ import {
 import Layout from "@/components/layout/Layout";
 import { Button } from "@/components/ui/button";
 import NearbyLocationsSection from "@/components/common/NearbyLocationsSection";
+import CompareAccountingFirmsSection from "@/components/common/CompareAccountingFirmsSection";
 
 const sections = [
   { id: "services-offered", title: "What Services Do Accountants in Ballymena Offer?" },
@@ -739,6 +740,9 @@ const AccountancyFirmsInBallymena = () => {
             </div>
           </div>
         </div>
+
+        <CompareAccountingFirmsSection currentCity="Derby" />
+
       </Layout>
     </>
   );

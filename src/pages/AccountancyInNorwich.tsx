@@ -4,7 +4,6 @@ import { Link } from "react-router-dom";
 import Layout from "@/components/layout/Layout";
 import NearbyLocationsSection from "@/components/common/NearbyLocationsSection";
 import LatestBlogsSection from "@/components/common/LatestBlogsSection";
-import CompareAccountingFirmsSection from "@/components/common/CompareAccountingFirmsSection";
 import { Button } from "@/components/ui/button";
 import {
   MapPin,
@@ -722,11 +721,10 @@ const AccountancyInNorwich: React.FC = () => {
                 <button
                   key={tab.key}
                   onClick={() => setActiveTab(tab.key as any)}
-                  className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 cursor-pointer ${
-                    activeTab === tab.key
+                  className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 cursor-pointer ${activeTab === tab.key
                       ? "bg-gold text-navy shadow-lg shadow-gold/30 font-bold scale-105"
                       : "bg-white/10 text-slate-300 hover:bg-white/20 hover:text-white border border-white/10"
-                  }`}
+                    }`}
                 >
                   {tab.label}
                 </button>
@@ -965,9 +963,8 @@ const AccountancyInNorwich: React.FC = () => {
                         {faq.q}
                       </span>
                       <ChevronDown
-                        className={`h-5 w-5 text-gold shrink-0 transition-transform duration-300 ${
-                          isOpen ? "rotate-180" : ""
-                        }`}
+                        className={`h-5 w-5 text-gold shrink-0 transition-transform duration-300 ${isOpen ? "rotate-180" : ""
+                          }`}
                       />
                     </button>
 
@@ -1045,8 +1042,6 @@ const AccountancyInNorwich: React.FC = () => {
         {/* ── LATEST BLOGS & GUIDES ─────────────────────────────────── */}
         <LatestBlogsSection />
 
-        {/* ── COMPARE ACCOUNTING FIRMS IN OTHER UK CITIES ───────────── */}
-        <CompareAccountingFirmsSection currentCity="Norwich" />
       </Layout>
     </>
   );

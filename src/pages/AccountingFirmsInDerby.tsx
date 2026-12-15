@@ -20,6 +20,7 @@ import {
 import Layout from "@/components/layout/Layout";
 import { Button } from "@/components/ui/button";
 import NearbyLocationsSection from "@/components/common/NearbyLocationsSection";
+import CompareAccountingFirmsSection from "@/components/common/CompareAccountingFirmsSection";
 
 const sections = [
   { id: "how-we-chose", title: "How We Chose These Accounting Firms in Derby" },
@@ -897,6 +898,8 @@ const AccountingFirmsInDerby = () => {
                   </Link>
                 </p>
 
+
+
                 {/* Final Banner */}
                 <div className="not-prose bg-gradient-to-r from-gray-900 to-gray-800 text-white rounded-xl p-8 my-8 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-md">
                   <div className="space-y-2">
@@ -927,6 +930,7 @@ const AccountingFirmsInDerby = () => {
             </div>
           </div>
         </div>
+        <CompareAccountingFirmsSection currentCity="Derby" />
 
       </Layout>
     </>

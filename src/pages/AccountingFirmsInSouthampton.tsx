@@ -24,6 +24,7 @@ import {
 import Layout from "@/components/layout/Layout";
 import { Button } from "@/components/ui/button";
 import NearbyLocationsSection from "@/components/common/NearbyLocationsSection";
+import CompareAccountingFirmsSection from "@/components/common/CompareAccountingFirmsSection";
 
 const sections = [
   { id: "how-we-chose", title: "How We Chose These Accounting Firms in Southampton" },
@@ -316,18 +317,16 @@ const AccountingFirmsInSouthampton = () => {
                     <li key={section.id}>
                       <button
                         onClick={() => scrollToSection(section.id)}
-                        className={`group flex items-baseline gap-3 w-full text-left text-sm transition-colors duration-150 ${
-                          activeSection === section.id
-                            ? "text-amber-700 font-semibold"
-                            : "text-gray-600 hover:text-gray-900"
-                        }`}
+                        className={`group flex items-baseline gap-3 w-full text-left text-sm transition-colors duration-150 ${activeSection === section.id
+                          ? "text-amber-700 font-semibold"
+                          : "text-gray-600 hover:text-gray-900"
+                          }`}
                       >
                         <span
-                          className={`text-xs font-mono shrink-0 w-5 ${
-                            activeSection === section.id
-                              ? "text-amber-600 font-bold"
-                              : "text-gray-400"
-                          }`}
+                          className={`text-xs font-mono shrink-0 w-5 ${activeSection === section.id
+                            ? "text-amber-600 font-bold"
+                            : "text-gray-400"
+                            }`}
                         >
                           {String(idx + 1).padStart(2, "0")}
                         </span>
@@ -396,8 +395,8 @@ const AccountingFirmsInSouthampton = () => {
                             row.firm.includes("Henleaze")
                               ? "bg-amber-50/40 hover:bg-amber-50/60 font-medium"
                               : index % 2 === 0
-                              ? "bg-white hover:bg-gray-50/80"
-                              : "bg-gray-50/40 hover:bg-gray-50"
+                                ? "bg-white hover:bg-gray-50/80"
+                                : "bg-gray-50/40 hover:bg-gray-50"
                           }
                         >
                           <td className="py-3 px-4 font-bold text-gray-900">
@@ -926,8 +925,9 @@ const AccountingFirmsInSouthampton = () => {
             </div>
           </div>
         </div>
+        <CompareAccountingFirmsSection currentCity="Derby" />
 
-        <NearbyLocationsSection currentCity="Southampton" />
+
       </Layout>
     </>
   );
