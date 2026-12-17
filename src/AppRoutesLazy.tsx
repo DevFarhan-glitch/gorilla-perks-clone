@@ -25,6 +25,8 @@ const PersonalTax = lazyWithRetry(() => import("./pages/services/PersonalTax"));
 const OutsourcedAccounting = lazyWithRetry(() => import("./pages/services/OutsourcedAccounting"));
 const Article = lazyWithRetry(() => import("./pages/Article"));
 const Blog = lazyWithRetry(() => import("./pages/Blog"));
+const ChristmasPartyTaxDeduction = lazyWithRetry(() => import("./pages/ChristmasPartyTaxDeduction"));
+const SelfAssessmentDeadline2027 = lazyWithRetry(() => import("./pages/SelfAssessmentDeadline2027"));
 const WhatIsAContractorAccountant = lazyWithRetry(() => import("./pages/WhatIsAContractorAccountant"));
 const HowToChooseContractorAccountant = lazyWithRetry(() => import("./pages/HowToChooseContractorAccountant"));
 const WhyContractorsNeedSpecialistAccountant = lazyWithRetry(() => import("./pages/WhyContractorsNeedSpecialistAccountant"));
@@ -144,6 +146,10 @@ export const AppRoutesLazy = () => (
         <Route path="/blog/:id" element={<Article />} />
         <Route path="/blog" element={<Blog />} />
         <Route path="/blog/" element={<Blog />} />
+        <Route path="/can-your-limited-company-claim-the-christmas-party-as-a-tax-deduction" element={<ChristmasPartyTaxDeduction />} />
+        <Route path="/can-your-limited-company-claim-the-christmas-party-as-a-tax-deduction/" element={<ChristmasPartyTaxDeduction />} />
+        <Route path="/self-assessment-deadline-31-january-2027" element={<SelfAssessmentDeadline2027 />} />
+        <Route path="/self-assessment-deadline-31-january-2027/" element={<SelfAssessmentDeadline2027 />} />
         <Route path="/what-is-a-contractor-accountant" element={<WhatIsAContractorAccountant />} />
         <Route path="/what-is-a-contractor-accountant/" element={<WhatIsAContractorAccountant />} />
         <Route path="/how-to-choose-contractor-accountant" element={<HowToChooseContractorAccountant />} />

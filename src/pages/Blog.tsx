@@ -5,6 +5,7 @@ import { Calendar, Clock, User, ArrowRight, BookOpen, ChevronRight } from "lucid
 import Layout from "@/components/layout/Layout";
 
 const allBlogs = [
+
   {
     id: "what-is-a-contractor-accountant",
     slug: "/what-is-a-contractor-accountant",
@@ -738,7 +739,41 @@ const allBlogs = [
     readTime: "9 min read",
     featured: false,
     tags: ["Accounting Firms", "Newcastle", "Accountants Newcastle", "Chartered Accountants", "Small Business", "Bookkeeping"]
-  }
+  },
+
+  {
+    id: "can-your-limited-company-claim-the-christmas-party-as-a-tax-deduction",
+    slug: "/can-your-limited-company-claim-the-christmas-party-as-a-tax-deduction",
+    title: "Can Your Limited Company Claim the Christmas Party as a Tax Deduction?",
+    subtitle: "Christmas Party Tax for Limited Companies Explained",
+    excerpt:
+      "Is a Christmas party tax deductible for a limited company? See the £150 per head rule, VAT and corporation tax treatment, and what happens if you go over.",
+    category: "Limited Company Tax Guide",
+    categoryColor: "amber",
+    image: "/Christmas%20Party%20Tax%20Deduction%20Guide.webp",
+    author: "Henleaze Team",
+    date: "December 2026",
+    readTime: "7 min read",
+    featured: false,
+    tags: ["Christmas Party", "£150 Rule", "VAT", "Corporation Tax", "Limited Company"],
+  },
+  {
+    id: "self-assessment-deadline-31-january-2027",
+    slug: "/self-assessment-deadline-31-january-2027",
+    title: "Self Assessment Deadline 31 January 2027: How to File, Pay and Avoid Penalties",
+    subtitle: "Self Assessment Deadline 31 January 2027: Your Guide",
+    excerpt:
+      "Self assessment is due by 31 January 2027, a Sunday. See how to file online, pay on time, avoid HMRC penalties and get help from a Bristol accountant.",
+    category: "Personal Tax Guide",
+    categoryColor: "amber",
+    image: "/Self%20Assessment%20Deadline.webp",
+    author: "Henleaze Team",
+    date: "December 2026",
+    readTime: "8 min read",
+    featured: false,
+    tags: ["Self Assessment", "31 January 2027", "HMRC Penalties", "Payments on Account"],
+  },
+
 ];
 
 

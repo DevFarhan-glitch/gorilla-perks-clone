@@ -13,6 +13,30 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 100,
+    title: "Self Assessment Deadline 31 January 2027: How to File, Pay and Avoid Penalties",
+    excerpt: "Self assessment is due by 31 January 2027, a Sunday. See how to file online, pay on time, avoid HMRC penalties and get help from a Bristol accountant.",
+    content: "Redirecting...",
+    author: "Henleaze Team",
+    date: "December 2026",
+    readTime: "8 min read",
+    category: "Personal Tax",
+    image: "/Self%20Assessment%20Deadline.webp",
+    slug: "/self-assessment-deadline-31-january-2027"
+  },
+  {
+    id: 99,
+    title: "Can Your Limited Company Claim the Christmas Party as a Tax Deduction?",
+    excerpt: "Is a Christmas party tax deductible for a limited company? See the £150 per head rule, VAT and corporation tax treatment, and what happens if you go over.",
+    content: "Redirecting...",
+    author: "Henleaze Team",
+    date: "December 2026",
+    readTime: "7 min read",
+    category: "Limited Company Tax",
+    image: "/Christmas%20Party%20Tax%20Deduction%20Guide.webp",
+    slug: "/can-your-limited-company-claim-the-christmas-party-as-a-tax-deduction"
+  },
+  {
     id: 6,
     title: "What Is a Contractor Accountant? A Complete Guide for UK Contractors",
     excerpt: "Learn what a contractor accountant is, how they help contractors and freelancers, and why specialist accounting support can save time and reduce tax risks.",

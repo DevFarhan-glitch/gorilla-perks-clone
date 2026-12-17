@@ -23,6 +23,8 @@ import PersonalTax from "./pages/services/PersonalTax";
 import OutsourcedAccounting from "./pages/services/OutsourcedAccounting";
 import Article from "./pages/Article";
 import Blog from "./pages/Blog";
+import ChristmasPartyTaxDeduction from "./pages/ChristmasPartyTaxDeduction";
+import SelfAssessmentDeadline2027 from "./pages/SelfAssessmentDeadline2027";
 import WhatIsAContractorAccountant from "./pages/WhatIsAContractorAccountant";
 import HowToChooseContractorAccountant from "./pages/HowToChooseContractorAccountant";
 import WhyContractorsNeedSpecialistAccountant from "./pages/WhyContractorsNeedSpecialistAccountant";
@@ -141,6 +143,10 @@ export const AppRoutesStatic = () => (
       <Route path="/blog/:id" element={<Article />} />
       <Route path="/blog" element={<Blog />} />
       <Route path="/blog/" element={<Blog />} />
+      <Route path="/can-your-limited-company-claim-the-christmas-party-as-a-tax-deduction" element={<ChristmasPartyTaxDeduction />} />
+      <Route path="/can-your-limited-company-claim-the-christmas-party-as-a-tax-deduction/" element={<ChristmasPartyTaxDeduction />} />
+      <Route path="/self-assessment-deadline-31-january-2027" element={<SelfAssessmentDeadline2027 />} />
+      <Route path="/self-assessment-deadline-31-january-2027/" element={<SelfAssessmentDeadline2027 />} />
       <Route path="/what-is-a-contractor-accountant" element={<WhatIsAContractorAccountant />} />
       <Route path="/what-is-a-contractor-accountant/" element={<WhatIsAContractorAccountant />} />
       <Route path="/how-to-choose-contractor-accountant" element={<HowToChooseContractorAccountant />} />
