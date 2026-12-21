@@ -301,5 +301,6 @@ export const blogPosts: BlogPost[] = [
     image: "/accounting-firms-in-newcastle.webp",
     slug: "/accounting-firms-in-newcastle"
   },
+
 ];
 

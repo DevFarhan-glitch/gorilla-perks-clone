@@ -774,6 +774,23 @@ const allBlogs = [
     tags: ["Self Assessment", "31 January 2027", "HMRC Penalties", "Payments on Account"],
   },
 
+  {
+    id: "christmas-gifts-for-staff-and-clients",
+    slug: "/christmas-gifts-for-staff-and-clients",
+    title: "Christmas Gifts for Staff and Clients: What a Limited Company Can Claim",
+    subtitle: "Christmas Gifts for Staff and Clients: Tax Rules",
+    excerpt:
+      "Find out what Christmas gifts a limited company can claim for staff and clients, including the £50 trivial benefits rule and VAT treatment.",
+    category: "Limited Company Tax Guide",
+    categoryColor: "amber",
+    image: "/Christmas%20Gifts%20for%20Staff%20and%20Clients.webp",
+    author: "Henleaze Team",
+    date: "December 2026",
+    readTime: "8 min read",
+    featured: false,
+    tags: ["Christmas Gifts", "Trivial Benefits", "£50 Rule", "VAT", "Corporation Tax"],
+  },
+
 ];
 
 
