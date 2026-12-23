@@ -13,6 +13,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 102,
+    title: "How to Change from a Sole Trader to a Limited Company: A Step-by-Step Guide",
+    excerpt: "Changing from sole trader to limited company: the steps, costs, VAT registration, asset transfers, tax rules & a checklist for UK business owners in 2026.",
+    content: "Redirecting...",
+    author: "Henleaze Team",
+    date: "December 2026",
+    readTime: "9 min read",
+    category: "Business Structure",
+    image: "/From%20Sole%20Trader%20to%20Limited%20Company.webp",
+    slug: "/changing-from-sole-trader-to-limited-company"
+  },
+  {
     id: 100,
     title: "Self Assessment Deadline 31 January 2027: How to File, Pay and Avoid Penalties",
     excerpt: "Self assessment is due by 31 January 2027, a Sunday. See how to file online, pay on time, avoid HMRC penalties and get help from a Bristol accountant.",

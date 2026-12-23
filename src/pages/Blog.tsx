@@ -5,7 +5,6 @@ import { Calendar, Clock, User, ArrowRight, BookOpen, ChevronRight } from "lucid
 import Layout from "@/components/layout/Layout";
 
 const allBlogs = [
-
   {
     id: "what-is-a-contractor-accountant",
     slug: "/what-is-a-contractor-accountant",
@@ -790,7 +789,22 @@ const allBlogs = [
     featured: false,
     tags: ["Christmas Gifts", "Trivial Benefits", "£50 Rule", "VAT", "Corporation Tax"],
   },
-
+  {
+    id: "changing-from-sole-trader-to-limited-company",
+    slug: "/changing-from-sole-trader-to-limited-company",
+    title: "How to Change from a Sole Trader to a Limited Company: A Step-by-Step Guide",
+    subtitle: "Changing from Sole Trader to Limited Company: Guide",
+    excerpt:
+      "Changing from sole trader to limited company: the steps, costs, VAT registration, asset transfers, tax rules & a checklist for UK business owners in 2026.",
+    category: "Business Structure Guide",
+    categoryColor: "amber",
+    image: "/From%20Sole%20Trader%20to%20Limited%20Company.webp",
+    author: "Henleaze Team",
+    date: "December 2026",
+    readTime: "9 min read",
+    featured: false,
+    tags: ["Sole Trader", "Limited Company", "Incorporation", "VAT68", "Tax Planning"],
+  },
 ];
 
 

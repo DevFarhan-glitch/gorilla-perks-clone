@@ -26,6 +26,7 @@ import Blog from "./pages/Blog";
 import ChristmasPartyTaxDeduction from "./pages/ChristmasPartyTaxDeduction";
 import SelfAssessmentDeadline2027 from "./pages/SelfAssessmentDeadline2027";
 import ChristmasGiftsStaffAndClients from "./pages/ChristmasGiftsStaffAndClients";
+import ChangingFromSoleTraderToLimitedCompany from "./pages/ChangingFromSoleTraderToLimitedCompany";
 import WhatIsAContractorAccountant from "./pages/WhatIsAContractorAccountant";
 import HowToChooseContractorAccountant from "./pages/HowToChooseContractorAccountant";
 import WhyContractorsNeedSpecialistAccountant from "./pages/WhyContractorsNeedSpecialistAccountant";
@@ -150,6 +151,8 @@ export const AppRoutesStatic = () => (
       <Route path="/self-assessment-deadline-31-january-2027/" element={<SelfAssessmentDeadline2027 />} />
       <Route path="/christmas-gifts-for-staff-and-clients" element={<ChristmasGiftsStaffAndClients />} />
       <Route path="/christmas-gifts-for-staff-and-clients/" element={<ChristmasGiftsStaffAndClients />} />
+      <Route path="/changing-from-sole-trader-to-limited-company" element={<ChangingFromSoleTraderToLimitedCompany />} />
+      <Route path="/changing-from-sole-trader-to-limited-company/" element={<ChangingFromSoleTraderToLimitedCompany />} />
       <Route path="/what-is-a-contractor-accountant" element={<WhatIsAContractorAccountant />} />
       <Route path="/what-is-a-contractor-accountant/" element={<WhatIsAContractorAccountant />} />
       <Route path="/how-to-choose-contractor-accountant" element={<HowToChooseContractorAccountant />} />

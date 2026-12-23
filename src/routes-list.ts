@@ -19,6 +19,7 @@ export const PRERENDER_ROUTES = [
   "/services/rd-tax-credit-claim",
   "/services/personal-tax-and-self-assessment-service",
   "/services/outsourced-accounting-services",
+  "/changing-from-sole-trader-to-limited-company",
   "/christmas-gifts-for-staff-and-clients",
   "/self-assessment-deadline-31-january-2027",
   "/can-your-limited-company-claim-the-christmas-party-as-a-tax-deduction",
