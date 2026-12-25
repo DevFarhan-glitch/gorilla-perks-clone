@@ -3,7 +3,6 @@ export const PRERENDER_ROUTES = [
   "/about",
   "/pricing",
   "/calculator",
-  "/tax-calculator",
   "/careers",
   "/contact",
   "/privacy-policy",

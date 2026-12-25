@@ -117,8 +117,8 @@ export const AppRoutesLazy = () => (
         <Route path="/pricing/" element={<Pricing />} />
         <Route path="/calculator" element={<Calculator />} />
         <Route path="/calculator/" element={<Calculator />} />
-        <Route path="/tax-calculator" element={<Calculator />} />
-        <Route path="/tax-calculator/" element={<Calculator />} />
+        <Route path="/tax-calculator" element={<Navigate to="/calculator" replace />} />
+        <Route path="/tax-calculator/" element={<Navigate to="/calculator" replace />} />
         <Route path="/careers" element={<Careers />} />
         <Route path="/careers/" element={<Careers />} />
         <Route path="/contact" element={<Contact />} />
