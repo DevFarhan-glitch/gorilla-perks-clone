@@ -27,6 +27,7 @@ const Header = () => {
 
   const mainServices = [
     { name: "Contractor Accounting", path: "/services/contractor-accountants" },
+    { name: "IR35 Accounting Services", path: "/ir35-accounting-services" },
     { name: "Small Business", path: "/services/small-business-accountants" },
     { name: "Landlord Services", path: "/services/landlord-accountants" },
     { name: "Payroll & HR", path: "/services/payroll-and-hr-services" },

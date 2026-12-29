@@ -21,6 +21,7 @@ import CompanySecretarial from "./pages/services/CompanySecretarial";
 import RDClaims from "./pages/services/RDClaims";
 import PersonalTax from "./pages/services/PersonalTax";
 import OutsourcedAccounting from "./pages/services/OutsourcedAccounting";
+import IR35AccountingServices from "./pages/services/IR35AccountingServices";
 import Article from "./pages/Article";
 import Blog from "./pages/Blog";
 import ChristmasPartyTaxDeduction from "./pages/ChristmasPartyTaxDeduction";
@@ -142,6 +143,8 @@ export const AppRoutesStatic = () => (
       <Route path="/services/personal-tax-and-self-assessment-service/" element={<PersonalTax />} />
       <Route path="/services/outsourced-accounting-services" element={<OutsourcedAccounting />} />
       <Route path="/services/outsourced-accounting-services/" element={<OutsourcedAccounting />} />
+      <Route path="/ir35-accounting-services" element={<IR35AccountingServices />} />
+      <Route path="/ir35-accounting-services/" element={<IR35AccountingServices />} />
       <Route path="/blog/:id" element={<Article />} />
       <Route path="/blog" element={<Blog />} />
       <Route path="/blog/" element={<Blog />} />

@@ -23,6 +23,7 @@ const CompanySecretarial = lazyWithRetry(() => import("./pages/services/CompanyS
 const RDClaims = lazyWithRetry(() => import("./pages/services/RDClaims"));
 const PersonalTax = lazyWithRetry(() => import("./pages/services/PersonalTax"));
 const OutsourcedAccounting = lazyWithRetry(() => import("./pages/services/OutsourcedAccounting"));
+const IR35AccountingServices = lazyWithRetry(() => import("./pages/services/IR35AccountingServices"));
 const Article = lazyWithRetry(() => import("./pages/Article"));
 const Blog = lazyWithRetry(() => import("./pages/Blog"));
 const ChristmasPartyTaxDeduction = lazyWithRetry(() => import("./pages/ChristmasPartyTaxDeduction"));
@@ -145,6 +146,8 @@ export const AppRoutesLazy = () => (
         <Route path="/services/personal-tax-and-self-assessment-service/" element={<PersonalTax />} />
         <Route path="/services/outsourced-accounting-services" element={<OutsourcedAccounting />} />
         <Route path="/services/outsourced-accounting-services/" element={<OutsourcedAccounting />} />
+        <Route path="/ir35-accounting-services" element={<IR35AccountingServices />} />
+        <Route path="/ir35-accounting-services/" element={<IR35AccountingServices />} />
         <Route path="/blog/:id" element={<Article />} />
         <Route path="/blog" element={<Blog />} />
         <Route path="/blog/" element={<Blog />} />
